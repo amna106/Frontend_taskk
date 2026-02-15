@@ -13,7 +13,7 @@ const MeetingCalendar = () => {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h2>📅 Meeting Calendar</h2>
+      <h2> Meeting Calendar</h2>
       <Calendar value={date} onChange={setDate} />
       <p>Selected date: {date.toDateString()}</p>
       <button

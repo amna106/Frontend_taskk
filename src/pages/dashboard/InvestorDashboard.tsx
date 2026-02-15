@@ -11,7 +11,6 @@ import { entrepreneurs } from '../../data/users';
 import { getRequestsFromInvestor } from '../../data/collaborationRequests';
 import MeetingCalendar from '../../components/MeetingCalender';
 import VideoCall from '../../components/VideoCall';
-import DocumentChamber from '../../components/DocumentChamber';
 import PaymentSection from '../../components/PaymentSection';
 import Security from '../../components/Security';
 
